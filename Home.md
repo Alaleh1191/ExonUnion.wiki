@@ -23,4 +23,7 @@ These two files must be sorted in the same way, thus the order of the gene uniqu
 
 After obtaining these two files, then the json file needs to be created that contains the data for the D3 graph. This is done by running the following command:
      
-      `python script.py [name of the exon union file] [name of the individual transcripts file] [starting from beginning of the file, to be for how many genes, default: the whole file]`
+     python script.py [name of the exon union file] [name of the individual transcripts file] [starting from beginning of the file, to be for how many genes, default: the whole file]
+
+The result will be saved in result.json. For viewing your result, just reload the page found at https://alaleh1191.github.io/ExonUnion/
+
