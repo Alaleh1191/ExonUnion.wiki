@@ -9,6 +9,7 @@ To create a graph you simply need
    * third column is the name of the transcript
    * 6th and 7th columns are the start and end of the transcript
    * 11th and 12th columns are the starts and ends of exons
+   Example: geneid_refGene.tsv 
 2. the column number of gene's unique id (0 is first column), default 0
 3. the column number of the chromosomes (0 is first column), default 3
 4. the number of genes to be considered for the graph, default all the genes in the file
